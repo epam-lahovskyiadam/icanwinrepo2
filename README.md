@@ -1,1 +1,8 @@
 # icanwinrepo
+
+*.db
+*.log
+
+target/
+bin/
+bin2/
